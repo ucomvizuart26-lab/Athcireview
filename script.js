@@ -343,7 +343,7 @@ window.goTo = function(route) {
     /* ── FORMS ──
        Envoi réel des formulaires vers docs@athci-transit.com (service FormSubmit).
        En cas d'échec, le visiteur peut renvoyer sa demande sur WhatsApp. */
-    var FORM_ENDPOINT = 'https://formsubmit.co/ajax/docs@athci-transit.com';
+    var FORM_ENDPOINT = 'https://formsubmit.co/ajax/37f256ae5cb580a2a9ed375bf21631f3';
     var WA_NUMBER = '2250768141515';
     var FIELD_LABELS = { name: 'Nom', company: 'Société', email: 'E-mail', phone: 'Téléphone', type: "Type d'opération", corridor: 'Corridor', message: 'Message' };
 
