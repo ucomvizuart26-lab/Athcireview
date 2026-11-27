@@ -382,7 +382,7 @@ window.goTo = function(route) {
         note.textContent = '';
 
         var payload = Object.assign({}, data, {
-          _subject: subject + ' — ' + name,
+          _subject: subject + ' : ' + name,
           _replyto: email,
           _template: 'table',
           _captcha: 'false'
@@ -431,8 +431,8 @@ window.goTo = function(route) {
       });
     }
 
-    bindForm('contact-form', 'form-note', 'Nouvelle demande de devis — site ATH CI');
-    bindForm('contact-form-simple', 'form-note-simple', 'Nouveau message — site ATH CI');
+    bindForm('contact-form', 'form-note', 'Nouvelle demande de devis du site ATH CI');
+    bindForm('contact-form-simple', 'form-note-simple', 'Nouveau message du site ATH CI');
 
     /* ── HEADER SHADOW ── */
     var header = document.querySelector('.site-header');
