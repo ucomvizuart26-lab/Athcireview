@@ -412,7 +412,17 @@ window.goTo = function(route) {
             var lines = Object.keys(data).map(function (k) { return k + ' : ' + data[k]; });
             var wa = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent('Bonjour ATH CI,\n' + subject + '\n\n' + lines.join('\n'));
             note.style.color = '#C0392B';
-            note.innerHTML = "L'envoi n'a pas abouti. Vous pouvez <a href=\"" + wa + "\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline;\">envoyer votre demande sur WhatsApp</a> ou nous écrire à docs@athci-transit.com.";
+            var link = document.createElement('a');
+            link.href = wa;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.style.color = 'inherit';
+            link.style.textDecoration = 'underline';
+            link.textContent = 'envoyer votre demande sur WhatsApp';
+            note.textContent = '';
+            note.appendChild(document.createTextNode("L'envoi n'a pas abouti. Vous pouvez "));
+            note.appendChild(link);
+            note.appendChild(document.createTextNode(' ou nous écrire à docs@athci-transit.com.'));
           })
           .then(function () {
             sending = false;
