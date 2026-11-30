@@ -9,14 +9,13 @@
 
   var EN = {
     /* ── Titres d'onglet ── */
-    'ATH CI — The Best Forwarder | Transit & Logistique Import-Export à Abidjan': 'ATH CI — The Best Forwarder | Freight Forwarding & Import-Export Logistics in Abidjan',
-    'ATH CI — The Best Forwarder | Transit & Logistique à Abidjan': 'ATH CI — The Best Forwarder | Freight Forwarding & Logistics in Abidjan',
-    'Nos prestations — ATH CI': 'Our services — ATH CI',
-    'Qui sommes-nous — ATH CI': 'About us — ATH CI',
-    'Réalisations — ATH CI': 'Our work — ATH CI',
-    'Nos partenaires — ATH CI': 'Our partners — ATH CI',
-    'Contact — ATH CI': 'Contact — ATH CI',
-    'Demander un devis — ATH CI': 'Request a quote — ATH CI',
+    'ATH CI | Transitaire et dédouanement à Abidjan et San Pedro': 'ATH CI | Freight forwarder and customs clearance in Abidjan and San Pedro',
+    'Nos prestations | ATH CI, transitaire à Abidjan': 'Our services | ATH CI, freight forwarder in Abidjan',
+    'Qui sommes-nous | ATH CI, transitaire à Abidjan': 'About us | ATH CI, freight forwarder in Abidjan',
+    'Réalisations | ATH CI': 'Our work | ATH CI',
+    'Nos partenaires | ATH CI': 'Our partners | ATH CI',
+    'Contact | ATH CI, transitaire à Abidjan': 'Contact | ATH CI, freight forwarder in Abidjan',
+    'Demander un devis de transit | ATH CI': 'Request a freight quote | ATH CI',
 
     /* ── Menu ── */
     'Accueil': 'Home',
@@ -212,7 +211,7 @@
     "Nom de l'entreprise": 'Company name',
     'Votre numéro de téléphone': 'Your phone number',
     'Nature de la marchandise, volume, délais souhaités...': 'Type of goods, volume, desired lead times...',
-    'ATH CI — accueil': 'ATH CI — home',
+    'ATH CI, accueil': 'ATH CI, home',
     'Services ATH CI': 'ATH CI services',
     'Equipe ATH CI': 'ATH CI team',
     'Partenaires ATH CI': 'ATH CI partners',
@@ -325,7 +324,9 @@
   /* Langue au chargement : choix précédent du visiteur, sinon langue du navigateur */
   var saved = null;
   try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
-  if (!saved) saved = /^en/i.test(navigator.language || '') ? 'en' : 'fr';
+  /* Les robots des moteurs de recherche (Google, Bing…) restent en français : c'est la langue de référence du site. */
+  var isBot = /bot|crawl|spider|slurp|Google-InspectionTool|Lighthouse|facebookexternalhit|WhatsApp/i.test(navigator.userAgent || '');
+  if (!saved) saved = (!isBot && /^en/i.test(navigator.language || '')) ? 'en' : 'fr';
   if (saved === 'en') setLang('en');
 
 })();

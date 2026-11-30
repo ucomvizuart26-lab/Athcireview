@@ -140,13 +140,13 @@ window.goTo = function(route) {
 
   function routeTitle(route) {
     var titles = {
-      accueil: 'ATH CI — The Best Forwarder | Transit & Logistique à Abidjan',
-      services: 'Nos prestations — ATH CI',
-      apropos: 'Qui sommes-nous — ATH CI',
-      realisations: 'Réalisations — ATH CI',
-      partenaires: 'Nos partenaires — ATH CI',
-      contact: 'Contact — ATH CI',
-      devis: 'Demander un devis — ATH CI'
+      accueil: 'ATH CI | Transitaire et dédouanement à Abidjan et San Pedro',
+      services: 'Nos prestations | ATH CI, transitaire à Abidjan',
+      apropos: 'Qui sommes-nous | ATH CI, transitaire à Abidjan',
+      realisations: 'Réalisations | ATH CI',
+      partenaires: 'Nos partenaires | ATH CI',
+      contact: 'Contact | ATH CI, transitaire à Abidjan',
+      devis: 'Demander un devis de transit | ATH CI'
     };
     return titles[route] || titles[DEFAULT_ROUTE];
   }
