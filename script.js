@@ -501,7 +501,7 @@ window.goTo = function(route) {
       if (existing) existing.remove();
       var iframe = document.createElement('iframe');
       iframe.id = 'lb-yt';
-      iframe.src = 'https://www.youtube.com/embed/' + item.src + '?autoplay=1&rel=0&modestbranding=1&controls=1&showinfo=0&iv_load_policy=3&enablejsapi=1';
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + item.src + '?autoplay=1&rel=0&modestbranding=1&controls=1&showinfo=0&iv_load_policy=3&enablejsapi=1';
       iframe.allow = 'autoplay; fullscreen';
       iframe.style.cssText = 'width:90vw;max-width:900px;height:50vw;max-height:500px;border:none;border-radius:8px;';
       lbImg.parentNode.insertBefore(iframe, lbImg);

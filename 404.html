@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Page introuvable | ATH CI</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta name="theme-color" content="#1B3A6B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root { --navy: #1B3A6B; --navy-deep: #142D54; --green: #32A959; --green-deep: #0C814A; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: #fff;
+    background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 60%, #1c4a78 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 32px max(20px, env(safe-area-inset-left, 0px)) 32px max(20px, env(safe-area-inset-right, 0px));
+    text-align: center;
+    position: relative; overflow-x: hidden;
+  }
+  body::before {
+    content: ''; position: absolute; inset: 0;
+    background: url('/images/port-athci.jpg') center / cover no-repeat;
+    opacity: 0.12; filter: grayscale(100%) brightness(0.5); pointer-events: none;
+  }
+  main { position: relative; max-width: 560px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+  .logo { width: 190px; height: auto; margin-bottom: 12px; }
+  .code {
+    font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; letter-spacing: 0.18em;
+    color: rgba(255,255,255,0.7); display: inline-flex; align-items: center; gap: 10px;
+  }
+  .code::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 0; font-weight: 700; text-wrap: balance; }
+  h1 span { color: var(--green); }
+  p { margin: 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.78); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    font-weight: 600; font-size: 15px; padding: 13px 22px; border-radius: 4px; text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+  .btn-primary { background: var(--green); color: #fff; }
+  .btn-primary:hover { background: var(--green-deep); }
+  .btn-ghost { color: #fff; border: 1px solid rgba(255,255,255,0.35); }
+  .btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+  .btn:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  .en { margin-top: 28px; font-size: 13px; color: rgba(255,255,255,0.5); }
+  .en a { color: rgba(255,255,255,0.75); }
+  @media (max-width: 420px) { .actions { flex-direction: column; width: 100%; } .btn { width: 100%; } }
+</style>
+</head>
+<body>
+<main>
+  <a href="/" aria-label="ATH CI, accueil"><img class="logo" src="/images/ATH-CI-horizontal-blanc.png" alt="ATH CI, transitaire à Abidjan" width="900" height="333"></a>
+  <span class="code">ERREUR 404</span>
+  <h1>Cette page s'est perdue<br><span>en cours de route.</span></h1>
+  <p>L'adresse demandée n'existe pas ou a été déplacée. Pas d'inquiétude, votre dossier, lui, reste entre de bonnes mains.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="/">Retour à l'accueil</a>
+    <a class="btn btn-ghost" href="/#devis">Demander un devis</a>
+  </div>
+  <p class="en">Page not found. <a href="/">Back to the home page</a></p>
+</main>
+</body>
+</html>
