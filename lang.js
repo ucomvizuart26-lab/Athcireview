@@ -25,8 +25,6 @@
     'RCCM : CI-ABJ-03-2026-B15-00008': 'Trade register (RCCM): CI-ABJ-03-2026-B15-00008',
     'Téléphone : +225 07 68 14 15 15': 'Phone: +225 07 68 14 15 15',
     'E-mail : docs@athci-transit.com': 'Email: docs@athci-transit.com',
-    'Hébergement': 'Hosting',
-    'GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.': 'GitHub, Inc. (GitHub Pages service), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.',
     'Conception et réalisation': 'Design and development',
     'UCOM VIZUART, agence de communication et de solutions digitales, Abidjan.': 'UCOM VIZUART, communication and digital solutions agency, Abidjan.',
     'Propriété intellectuelle': 'Intellectual property',
