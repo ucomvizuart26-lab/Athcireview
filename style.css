@@ -177,7 +177,7 @@ button{ font-family: inherit; }
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('images/port-athci.png');
+  background-image: url('images/port-athci.jpg');
   background-size: 140%;
   background-position: 40% center;
   background-repeat: no-repeat;
@@ -419,7 +419,7 @@ a.contact-row:hover{ transform: translateX(3px); }
 }
 .teaser-card--prestations::before { background-image: url('images/hevea-cajou.jpg');background-position: 30% center;
  }
-.teaser-card--apropos::before { background-image: url('images/bureauathci.png'); }
+.teaser-card--apropos::before { background-image: url('images/bureauathci.jpg'); }
 .teaser-card--realisations::before { background-image: url('images/dokers-athci.jpg'); }
 .teaser-card--contact::before { 
   background-image: url('images/contact-athci.jpg');
@@ -666,7 +666,7 @@ a.contact-row:hover{ transform: translateX(3px); }
    PARTENAIRES
    ========================================================= */
 .page-hero--partenaires::before {
-  background-image: url('images/port-athci.png');
+  background-image: url('images/port-athci.jpg');
   background-size: cover;
   background-position: center center;
 }
@@ -908,3 +908,6 @@ a.contact-row:hover{ transform: translateX(3px); }
   .hero-stats li { padding: 0 5px; }
   .hero-stats strong { font-size: 15px; }
 }
+
+/* Images WebP : <picture> transparent pour la mise en page */
+.page-hero-img-right picture { display: contents; }
