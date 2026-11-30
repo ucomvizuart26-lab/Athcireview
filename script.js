@@ -1,4 +1,4 @@
-var ROUTES_G = ['accueil', 'services', 'apropos', 'realisations', 'partenaires', 'contact', 'devis'];
+var ROUTES_G = ['accueil', 'services', 'apropos', 'realisations', 'partenaires', 'contact', 'devis', 'mentions'];
 
 window.goTo = function(route) {
   document.querySelectorAll('.view').forEach(function(v) { v.classList.remove('is-active'); });
@@ -89,7 +89,7 @@ window.goTo = function(route) {
 
 (function () {
 
-  var ROUTES = ['accueil', 'services', 'apropos', 'realisations', 'partenaires', 'contact', 'devis'];
+  var ROUTES = ['accueil', 'services', 'apropos', 'realisations', 'partenaires', 'contact', 'devis', 'mentions'];
   var DEFAULT_ROUTE = 'accueil';
 
   var views = {};
@@ -146,7 +146,8 @@ window.goTo = function(route) {
       realisations: 'Réalisations | ATH CI',
       partenaires: 'Nos partenaires | ATH CI',
       contact: 'Contact | ATH CI, transitaire à Abidjan',
-      devis: 'Demander un devis de transit | ATH CI'
+      devis: 'Demander un devis de transit | ATH CI',
+      mentions: 'Mentions légales et confidentialité | ATH CI'
     };
     return titles[route] || titles[DEFAULT_ROUTE];
   }
